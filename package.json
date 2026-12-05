@@ -28,7 +28,7 @@
     "typescript": "^7.0.2"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.13",
+    "@babel/core": "^7.29.16",
     "@babel/eslint-parser": "^7.29.13",
     "eslint": "^9.10.0",
     "eslint-config-airbnb-base": "^15.0.0",
